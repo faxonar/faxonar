@@ -37,4 +37,4 @@ Designing, operating, and securing distributed IT infrastructures (`HQ + 30+ bra
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fedor-sviridov-053270173)
 [![Telegram](https://img.shields.io/badge/Telegram-@faxonar-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/faxonar)
-[![Email](https://img.shields.io/badge/Email-fedya.s@mail.ru-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fedya.s@mail.ru)
+[![Email](https://img.shields.io/badge/Email-faxonar@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:faxonar@gmail.com)
